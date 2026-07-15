@@ -1,0 +1,23 @@
+*.iml
+.DS_Store
+
+# Android Studio and Gradle
+.gradle/
+.idea/
+/build/
+**/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine configuration
+/local.properties
+local.properties
+
+# Firebase configuration
+/app/google-services.json
+
+# Build outputs
+*.apk
+*.aab
+*.ap_
